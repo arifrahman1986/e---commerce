@@ -1,0 +1,37 @@
+@import "tailwindcss";
+.slick-dots .slick-active div{
+
+    background-color: red;
+}
+.slick-slide .slick-active .slick-current{
+
+
+    display:flex;
+    justify-content: center;
+}
+.pagination{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap:5px;
+    font-size: 1.2rem;
+    overflow-y: hidden;
+    cursor: pointer;
+   
+}
+.pagination .page-num:hover{
+    background-color: #5AB1BB;
+    color:white
+}
+.pagination .page-num{
+    padding: 8px;
+}
+.pagination .active{
+   background-color: #5AB1BB;  
+}
+body{
+    overflow-x: hidden;
+   
+}
